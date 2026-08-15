@@ -10,6 +10,7 @@ Noor Kids is a kid-friendly digital learning platform designed to make learning 
 
 The current version is a working prototype. Further development and improvements are planned using FlutterFlow.
 
+
 ## Project Vision
 
 The goal of Noor Kids is to create an engaging learning environment where children can explore educational content through a simple and interactive digital experience.
@@ -39,13 +40,14 @@ The interface is designed to make it easy for children to move between learning 
 
 ## Development
 
-**Initial AI Development:** Google AI Studio
+**Initial Development:** Google AI Studio
 
-**Planned Development:** FlutterFlow
+**Next Development Phase:** FlutterFlow
 
 **Project Type:** AI Educational Application
 
-**Status:** In Development
+**Status:** Live Prototype
+
 
 ## My Role
 
