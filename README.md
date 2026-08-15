@@ -53,7 +53,7 @@ I designed the concept, planned the user experience and learning features, devel
 
 ## Demo
 
-[Watch Noor Kids Working Demo](https://drive.google.com/file/d/1DjFOS7_yFJICBvfhAuQpaFeHIEt3FDJ8/view?usp=sharing)
+[Watch Noor Kids Working Demo](https://noor-kids-hub.ai.studio)
 
 ## Development Roadmap
 
