@@ -2,7 +2,7 @@
 
 ### AI-Powered Learning Platform for Kids
 
-Noor Kids is a kid-friendly digital learning platform designed to make learning more interactive, simple, and engaging for children.
+A safe, kid-friendly Islamic learning platform designed to help children explore educational content while staying away from inappropriate content.
 
 ## Project Status
 
@@ -13,7 +13,7 @@ The current version is a working prototype. Further development and improvements
 
 ## Project Vision
 
-The goal of Noor Kids is to create an engaging learning environment where children can explore educational content through a simple and interactive digital experience.
+The goal of Noor Kids is to create an engaging learning environment where muslim children can explore educational content through a simple and interactive digital experience.
 
 ## Key Features
 
